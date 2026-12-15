@@ -2,7 +2,7 @@
   datasource:
     url: ${SUPABASE_DB_URL:${SPRING_DATASOURCE_URL:jdbc:postgresql://aws-0-ap-northeast-2.pooler.supabase.com:5432/postgres?sslmode=require&tcpKeepAlive=true}}
     username: ${SUPABASE_DB_USER:${SPRING_DATASOURCE_USERNAME:postgres.sblbjcccxwffdhbcisoi}}
-    password: ${SUPABASE_DB_PASSWORD:${SPRING_DATASOURCE_PASSWORD:351264.aAbc}}
+    password: ${SUPABASE_DB_PASSWORD:${SPRING_DATASOURCE_PASSWORD:}}
     driver-class-name: org.postgresql.Driver
     hikari:
       maximum-pool-size: 5

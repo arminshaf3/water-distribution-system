@@ -28,6 +28,7 @@ public class WaterPriceService {
         this.userRepository = userRepository;
     }
 
+    @Transactional(readOnly = true)
     public WaterPriceDto getActiveWaterPrice() {
         WaterPrice activePrice = waterPriceRepository.findCurrentActivePrice()
                 .orElseThrow(() -> new ResourceNotFoundException("WaterPrice", "status", "ACTIVE"));
@@ -35,6 +36,7 @@ public class WaterPriceService {
         return mapToDto(activePrice);
     }
 
+    @Transactional(readOnly = true)
     public List<WaterPriceDto> getPriceHistory() {
         return waterPriceRepository.findAllByOrderByEffectiveFromDesc().stream()
                 .map(this::mapToDto)

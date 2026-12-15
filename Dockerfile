@@ -21,6 +21,6 @@ ENV PORT=7860
 ENV SPRING_PROFILES_ACTIVE=supabase
 ENV SPRING_DATASOURCE_URL=jdbc:postgresql://db.sblbjcccxwffdhbcisoi.supabase.co:5432/postgres?sslmode=require
 ENV SPRING_DATASOURCE_USERNAME=postgres
-ENV SPRING_DATASOURCE_PASSWORD=351264.aAbc
+ENV SPRING_DATASOURCE_PASSWORD=
 
 ENTRYPOINT ["java", "-jar", "app.jar", "--server.port=7860"]
